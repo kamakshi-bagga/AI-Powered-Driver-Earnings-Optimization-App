@@ -1,0 +1,17 @@
+version: "3"
+
+agent:
+  authtoken: 3FX3cDjeET7hhv9vBKWcPbZb4hS_49miMY17ygudsZcXE4MKH
+
+tunnels:
+  frontend:
+    proto: http
+    addr: 5173
+
+  backend:
+    proto: http
+    addr: 5000
+
+  ai:
+    proto: http
+    addr: 5001
